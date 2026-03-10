@@ -37,6 +37,14 @@ fastlane/test_output
 .Spotlight-V100
 .Trashes
 
+# Skills / AI agents
+.agents/
+.agent/
+.claude/
+.qwen/
+skills/
+skills-lock.json
+
 # Instruments
 *.trace
 
